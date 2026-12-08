@@ -14,8 +14,6 @@ Building things that matter — one commit at a time
 
 </div>
 
-
-
 ---
 
 <div align="center">
