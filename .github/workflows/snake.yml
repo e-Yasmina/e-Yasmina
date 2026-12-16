@@ -9,7 +9,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         with:
           # github_user_name: e-Yasmina
@@ -19,10 +19,10 @@ jobs:
             # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             # dist/github-contribution-grid-snake.svg?palette=github-light
             dist/snake.svg?color_snake=#8a2be2&color_dots=#8b949e33,#9be9a8,#40c463,#30a14e,#216e39
-      - uses: actions/upload-artifact@v4
-        with:
-          name: snake
-          path: dist
+      # - uses: actions/upload-artifact@v4
+        # with:
+        #   name: snake
+        #   path: dist
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
