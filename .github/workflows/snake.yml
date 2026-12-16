@@ -1,33 +1,35 @@
+
 name: Generate Snake
+
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      # - uses: actions/checkout@v4
-      - uses: Platane/snk@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Snake
+        uses: Platane/snk@v3
         with:
-          # github_user_name: e-Yasmina
-          user_name: github-actions[bot]
-          user_email: github-actions[bot]@users.noreply.github.com
+          github_user_name: e-Yasmina
           outputs: |
-            # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            # dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/snake.svg?color_snake=#8a2be2&color_dots=#8b949e33,#9be9a8,#40c463,#30a14e,#216e39
-        - name: Make empty squares transparent
+            dist/snake.svg?color_snake=%238a2be2&color_dots=%238b949e33,%239be9a8,%2340c463,%2330a14e,%23216e39
+
+      - name: Make empty squares transparent
         run: |
-          sudo chown -R "$USER" dist
-          sed -i 's/<\/svg>/<style>:root{--ce:#8b949e33!important;--c0:#8b949e33!important;--cb:#1b1f2300!important;}</style><\/svg>/' dist/snake.svg
-      # - uses: actions/upload-artifact@v4
-        # with:
-        #   name: snake
-        #   path: dist
-      - uses: peaceiris/actions-gh-pages@v4
+          sed -i 's/#8b949e33/#00000000/g' dist/snake.svg
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
