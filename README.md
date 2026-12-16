@@ -32,7 +32,7 @@ Building things that matter — one commit at a time
 </div> -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="80%">
+  <img src="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/snake.svg" alt="Contribution snake" width="80%">
 </div>
 
 <div align="center">
