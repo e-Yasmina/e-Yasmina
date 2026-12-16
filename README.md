@@ -23,12 +23,16 @@ Building things that matter — one commit at a time
 
 ---
 
-<div align="center">
+<!-- <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/github-contribution-grid-snake-dark.svg">
   </picture>
+</div> -->
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/e-Yasmina/e-Yasmina/gh-pages/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="80%">
 </div>
 
 <div align="center">
