@@ -25,7 +25,8 @@ jobs:
           user_email: github-actions[bot]@users.noreply.github.com
           outputs: |
             # dist/snake.svg?color_snake=%238a2be2&color_dots=%238b949e33,%239be9a8,%2340c463,%2330a14e,%23216e39
-             dist/snake.svg?color_snake=%238a2be2&color_dots=transparent,%239be9a8,%2340c463,%2330a14e,%23216e39
+            # dist/snake.svg?color_snake=%238a2be2&color_dots=transparent,%239be9a8,%2340c463,%2330a14e,%23216e39
+             dist/snake.svg?color_snake=#8a2be2&color_dots=#8b949e33,#9be9a8,#40c463,#30a14e,#216e39
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
