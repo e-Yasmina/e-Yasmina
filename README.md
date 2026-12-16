@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://e-yasmina.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; color: inherit !important; border: none !important;">
+<!-- <a href="https://e-yasmina.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; color: inherit !important; border: none !important;">
 <pre style="text-decoration: none !important; color: inherit !important; border: none !important;">
 ██╗   ██╗ █████╗ ███████╗███╗   ███╗██╗███╗   ██╗ █████╗
  ╚██╗ ██╔╝██╔══██╗██╔════╝████╗ ████║██║████╗  ██║██╔══██╗
@@ -8,7 +8,13 @@
     ██║   ██║  ██║███████║██║ ╚═╝ ██║██║██║ ╚████║██║  ██║
     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
 </pre>
-</a>
+</a> -->
+<div align="center">
+  <a href="https://e-yasmina.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yasmina+%F0%9F%91%8B;Eating+bugs%2C+one+commit+at+a+time;Visit+e-yasmina.com" alt="Yasmina">
+  </a>
+</div>
+
 🚀 Software Engineer | 🏥 Health IT Enthusiast | 🤖 AI Tinkerer | 🎮 Dev who games
 
 Building things that matter — one commit at a time
