@@ -1,5 +1,6 @@
 <div align="center">
-<pre>
+<a href="https://e-yasmina.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; color: inherit !important; border: none !important;">
+<pre style="text-decoration: none !important; color: inherit !important; border: none !important;">
 ██╗   ██╗ █████╗ ███████╗███╗   ███╗██╗███╗   ██╗ █████╗
  ╚██╗ ██╔╝██╔══██╗██╔════╝████╗ ████║██║████╗  ██║██╔══██╗
   ╚████╔╝ ███████║███████╗██╔████╔██║██║██╔██╗ ██║███████║
@@ -7,7 +8,7 @@
     ██║   ██║  ██║███████║██║ ╚═╝ ██║██║██║ ╚████║██║  ██║
     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
 </pre>
-
+</a>
 🚀 Software Engineer | 🏥 Health IT Enthusiast | 🤖 AI Tinkerer | 🎮 Dev who games
 
 Building things that matter — one commit at a time
