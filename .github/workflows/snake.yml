@@ -19,6 +19,10 @@ jobs:
             # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             # dist/github-contribution-grid-snake.svg?palette=github-light
             dist/snake.svg?color_snake=#8a2be2&color_dots=#8b949e33,#9be9a8,#40c463,#30a14e,#216e39
+        - name: Make empty squares transparent
+        run: |
+          sudo chown -R "$USER" dist
+          sed -i 's/<\/svg>/<style>:root{--ce:#8b949e33!important;--c0:#8b949e33!important;--cb:#1b1f2300!important;}</style><\/svg>/' dist/snake.svg
       # - uses: actions/upload-artifact@v4
         # with:
         #   name: snake
