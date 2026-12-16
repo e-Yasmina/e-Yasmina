@@ -9,21 +9,57 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      # - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         with:
-          # github_user_name: e-Yasmina
           user_name: github-actions[bot]
           user_email: github-actions[bot]@users.noreply.github.com
           outputs: |
-            # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            # dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/snake.svg?color_snake=#8a2be2&color_dots=#00000000,#9be9a8,#40c463,#30a14e,#216e39
-      # - uses: actions/upload-artifact@v4
-        # with:
-        #   name: snake
-        #   path: dist
+            dist/snake.svg?color_snake=#8a2be2&color_dots=#8b949e33,#9be9a8,#40c463,#30a14e,#216e39
+      - name: Make empty squares transparent
+        run: |
+          sudo chown -R "$USER" dist
+          python3 - <<'EOF'
+          import re, pathlib
+          p = pathlib.Path("dist/snake.svg")
+          s = p.read_text()
+          # 1) Remove any full background rect if present
+          s = re.sub(r'<rect[^>]*fill="#(?:161b22|0d1117|ffffff|fff)"[^>]*/>', '', s)
+          # 2) Force empty / zero-contribution cells to transparent fill
+          s = re.sub(r'fill="#(?:8b949e33|ebedf0|21262d|161b22|30363d)"', 'fill="transparent"', s, flags=re.I)
+          # 3) Inject CSS as a safety net for any class-based coloring
+          s = s.replace('</svg>', '<style>rect[fill="#161b22"],rect[fill="#0d1117"],rect[fill="#ebedf0"]{fill:transparent!important}</style></svg>')
+          p.write_text(s)
+          EOF
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
+# name: Generate Snake
+# on:
+#   schedule:
+#     - cron: "0 0 * * *"
+#   workflow_dispatch:
+# permissions:
+#   contents: write
+# jobs:
+#   build:
+#     runs-on: ubuntu-latest
+#     steps:
+#       # - uses: actions/checkout@v4
+#       - uses: Platane/snk@v3
+#         with:
+#           # github_user_name: e-Yasmina
+#           user_name: github-actions[bot]
+#           user_email: github-actions[bot]@users.noreply.github.com
+#           outputs: |
+#             # dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+#             # dist/github-contribution-grid-snake.svg?palette=github-light
+#             dist/snake.svg?color_snake=#8a2be2&color_dots=#00000000,#9be9a8,#40c463,#30a14e,#216e39
+#       # - uses: actions/upload-artifact@v4
+#         # with:
+#         #   name: snake
+#         #   path: dist
+#       - uses: peaceiris/actions-gh-pages@v4
+#         with:
+#           github_token: ${{ secrets.GITHUB_TOKEN }}
+#           publish_dir: ./dist
