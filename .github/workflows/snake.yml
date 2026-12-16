@@ -20,9 +20,9 @@ jobs:
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          # github_user_name: e-Yasmina
-          user_name: github-actions[bot]
-          user_email: github-actions[bot]@users.noreply.github.com
+          github_user_name: e-Yasmina
+          # user_name: github-actions[bot]
+          # user_email: github-actions[bot]@users.noreply.github.com
           outputs: |
             # dist/snake.svg?color_snake=%238a2be2&color_dots=%238b949e33,%239be9a8,%2340c463,%2330a14e,%23216e39
             # dist/snake.svg?color_snake=%238a2be2&color_dots=transparent,%239be9a8,%2340c463,%2330a14e,%23216e39
